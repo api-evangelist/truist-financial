@@ -93,12 +93,21 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Truist Financial Agentic Access](https://apis.io/agentic-access/truist-financial/truist-financial-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [Truist Account](https://apis.io/schemas/truist-financial/truist-financial-account/)
+- [AccountBalances](https://apis.io/schemas/truist-financial/truist-financial-account-balances/)
+- [AccountListResponse](https://apis.io/schemas/truist-financial/truist-financial-account-list-response/)
+- [CommercialAccount](https://apis.io/schemas/truist-financial/truist-financial-commercial-account/)
+- [CommercialAccountBalances](https://apis.io/schemas/truist-financial/truist-financial-commercial-account-balances/)
+- [CommercialAccountListResponse](https://apis.io/schemas/truist-financial/truist-financial-commercial-account-list-response/)
+- [CommercialAccountSummary](https://apis.io/schemas/truist-financial/truist-financial-commercial-account-summary/)
+- [CommercialTransaction](https://apis.io/schemas/truist-financial/truist-financial-commercial-transaction/)
+- [CommercialTransactionListResponse](https://apis.io/schemas/truist-financial/truist-financial-commercial-transaction-list-response/)
 - [Truist Transaction](https://apis.io/schemas/truist-financial/truist-financial-transaction/)
+- [TransactionListResponse](https://apis.io/schemas/truist-financial/truist-financial-transaction-list-response/)
 
 #### JSON Structure (2)
 
@@ -196,18 +205,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 38.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 57.7 |
+| Contract quality | 62.8 |
 | Contract governance | 31.8 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 32.9 |
+| Access clarity | 21.3 |
 
-**Agent readiness 28.4** — agent-aware
+**Agent readiness 27.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -232,8 +241,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 39.4** — Banking & Open Finance
+**Regulatory alignment 34.6** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/truist-financial/](https://apis.io/providers/truist-financial/).
 
